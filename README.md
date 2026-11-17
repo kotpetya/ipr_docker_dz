@@ -21,7 +21,7 @@ cp .env.example .env
 | переменная | значение по умолчанию в `.env.example` | что задаёт |
 |---|---|---|
 | `APP_PORT` | `8080` | порт на компьютере, который пробрасывается на порт `8000` в контейнере |
-| `GREETING` | `Hello from Compose` | текст приветствия в поле `greeting` |
+| `GREETING` | `hi, it's kotpetya (sabaton)` | текст приветствия в поле `greeting` |
 
 ## запуск
 

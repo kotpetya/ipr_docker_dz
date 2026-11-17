@@ -2,9 +2,9 @@ services:
   app:
     build: .
     ports:
-      - "${APP_PORT:-8080}:8000"
+      - "127.0.0.1:${APP_PORT:-8080}:8000"
     environment:
-      GREETING: ${GREETING:-Hello, Docker!}
+      GREETING: "${GREETING:-hi, it's kotpetya (sabaton)}"
       STORAGE: redis
       REDIS_URL: redis://redis:6379/0
     depends_on:
